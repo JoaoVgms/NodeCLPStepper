@@ -1,0 +1,255 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family:sans-serif;
+    color: var(--main_text_color);
+}
+body
+{
+    background-color: var(--main_background_color);
+}
+
+
+
+
+#top_PLC
+{
+    border-top-left-radius: 3px;
+}
+#bottom_PLC
+{
+    border-bottom-right-radius: 3px;
+}
+#all_body
+{
+    overflow: hidden;
+    height: inherit;
+    width: inherit;
+    justify-items: center;
+    padding: 2rem;
+}
+#wrapper_PLC
+{
+    margin-bottom: 2rem;
+    width: min-content;
+    display: block;
+    overflow: hidden;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: var(--highlight_color_1);
+}
+.edges
+{
+    height: 15rem;
+    background-color: var(--main_PLC_color);
+    display: flex;
+    justify-content: space-between;
+}
+#device_name
+{
+
+    font-size: 1.3rem;
+    color: var(--main_text_color);
+    font-weight: bold;
+    letter-spacing: 0.1rem;
+    justify-self:flex-end;
+    width: min-content;
+    overflow: hidden;
+    padding: 4rem;
+}
+
+#middle_PLC
+{
+    display: flex;
+    height: inherit;
+}
+.ear
+{
+    width: 10rem;
+    height: 1rem;
+    background-color: var(--main_PLC_color);
+}
+#bottom_left
+{
+    justify-self: start;
+    border-bottom-right-radius: 100%;
+    border-bottom-left-radius: 3px;
+
+}
+#top_right
+{
+    justify-self: end;
+    border-top-left-radius: 100%;
+    border-top-right-radius: 3px;
+}
+/* CENTRO */
+#center_middle_panel
+{
+    width: 20rem;
+    background-color: var(--main_PLC_color);
+    border: 1px;
+    border-top: 0;
+    border-bottom: 0;
+    border-color: #424b53;
+    border-style: solid;
+}
+
+/* ESQUERDA */
+#left_middle_panel
+{
+    background-color: var(--main_PLC_color);
+    width: 15rem;
+}
+
+#all_blank
+{
+    height: 44px;
+}
+#all_status
+{
+    padding-left: 1rem;
+}
+
+
+#middle_status_text
+{
+    writing-mode:sideways-lr;
+    text-align: end;
+    letter-spacing: 0.1rem;
+    margin-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+/* DIREITA */
+.container
+{
+    display: flex;
+    width: min-content;
+    border-radius: 3px;
+    margin: 0.5rem;
+}
+
+
+
+
+.all
+{
+    background: var(--main_PLC_color);
+    background: linear-gradient(0deg, var(--highlight_color_2) 0%, var(--main_PLC_color) 50%, var(--highlight_color_2) 100%);
+    display: flex;
+    padding-right: 3rem;
+    padding-left: 6rem;
+}
+
+#middle_right
+{
+    height: 13rem;
+    padding: 0.5rem;
+    display: grid;
+    align-content: space-between;
+    font-size: 1rem;
+    color: var(--main_text_color);
+    font-weight:bold;
+    letter-spacing: 0.195rem;
+}
+#right_middle_panel
+{
+    background-color: var(--main_PLC_color);
+    height: max-content;
+    width: max-content;
+    display: inline-block;
+}
+.right_text
+{
+    width: fit-content;
+    padding: 0.3rem;
+    padding-top: 0;
+    margin-left: 6rem;
+    border: 3px;
+    border-top: 0;
+    border-style: solid;
+    border-color: var(--main_text_color);;
+}
+#input1
+{
+    margin-left: 1rem;
+}
+#output0
+{
+    padding: 0.3rem;
+    padding-bottom: 0;
+    border: 3px;
+    border-bottom: 0;
+    border-style: solid;
+    border-color: var(--main_text_color);
+}
+#output1
+{
+    padding: 0.3rem;
+    padding-bottom: 0;
+    margin-left: 1rem;
+    border: 3px;
+    border-bottom: 0;
+    border-style: solid;
+    border-color: var(--main_text_color);;
+    padding-right: 7.1rem;
+}
+#middle_right_text
+{
+    display: flex;
+}
+#center_right_text
+{
+    text-align: right;
+    padding-right: 2.5rem;
+    letter-spacing: normal;
+}
+
+/* SINAL ANALOGICO */
+#analog_wrapper
+{
+    display: flex;
+    background-color: var(--main_PLC_color);
+    width:40%;
+    padding: 1rem;
+    border-radius: 1rem;
+    justify-content: center;
+    text-align: center;
+    color: var(--main_text_color);
+
+}
+#analog_signal
+{
+    background-color: var(--main_PLC_color);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 3px;
+    border: 1px;
+    border-style: solid;
+    border-color:  var(--led_border);
+}
+
+
+
+
+/* CONTROLE DO MOTOR */
+
+#motor_control_button
+{
+    margin: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main_PLC_color);
+    height: 3rem;
+    padding-inline: 3rem;
+    border-radius: 1.5rem;
+    color: var(--main_text_color);
+}
+#motor_control_button:hover
+{
+    cursor: pointer;
+    background-color:var(--highlight_color_2);
+}

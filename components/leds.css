@@ -1,0 +1,102 @@
+#input
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 10px;
+    height: 10px;
+    color: white;
+    background-color: 	var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.5rem;
+}
+#input.off
+{
+    background-color: grey;
+}
+#input.on
+{
+    background-color: var(--main_green);
+}
+
+#output
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 10px;
+    height: 10px;
+    color: white;
+    background-color: 	var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.5rem;
+    cursor: pointer;
+}
+#output.off
+{
+    background-color: grey;
+}
+#output.on
+{
+    background-color: var(--main_green);
+}
+
+#status
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 10px;
+    height: 10px;
+    background-color: var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.5rem;
+}
+#status.off
+{
+    background-color: grey;
+}
+#status.on
+{
+    background-color: var(--main_green);
+}
+#status.yellow
+{
+    background-color: var(--main_yellow);
+}
+#status.red
+{
+    background-color: var(--main_red)
+}
+
+#enable
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 10px;
+    height: 10px;
+    background-color: var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.5rem;
+}
+#enable.off
+{
+    background-color: grey;
+}
+#enable.on
+{
+    background-color: var(--main_green);
+}
+#enable.red
+{
+    background-color: var(--main_red)
+}

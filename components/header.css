@@ -1,0 +1,78 @@
+#plc_info
+{
+    width: inherit;
+    background-color: #323a52;
+    padding: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 3rem;
+}
+
+
+#plc_status
+{
+    display: flex;
+    gap: 3rem;
+}
+.container
+{
+    display: flex;
+    align-items: center;
+
+}
+.header_container
+{
+    margin-bottom: 2rem;
+}
+#status
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 10px;
+    height: 10px;
+    background-color: var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.45rem;
+}
+#status.off
+{
+    background-color: grey;
+}
+#status.on
+{
+    background-color: var(--main_green);
+}
+#status.yellow
+{
+    background-color: var(--main_yellow);
+}
+#status.red
+{
+    background-color: var(--main_red)
+}
+#input
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 10px;
+    height: 10px;
+    color: white;
+    background-color: 	var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.5rem;
+}
+#input.off
+{
+    background-color: grey;
+}
+#input.on
+{
+    background-color: var(--main_green);
+}

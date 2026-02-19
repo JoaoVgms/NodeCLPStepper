@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="images.jpg">
+    <meta charset="UTF-8">
+    <script src="index.js"></script>
+    <link rel="stylesheet" href="./components/link_index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLP</title>
+</head>
+
+<body>
+
+    <div id="all_body">
+            <div id="alert" class="hide">
+                <p id="alert_message">--</p>
+            </div>
+        <div id="wrapper_PLC">
+
+            <div id="top_right" class="ear">
+            </div>
+            <div id="top_PLC" class="edges">
+                <div id="siemens_logo" class="onplc">
+                    <img id="logo" src="Siemens.png">
+                </div>
+                <div id="device_name">
+                    <p>SIMATIC</p>
+                    <p>S7-1200</p>
+                </div>
+            </div>
+            <div id="middle_PLC">
+                <div id="left_middle_panel">
+                    <div id="all_status" class="all">
+                        
+                        <div id="status_container" class="container">
+                            
+                            <div id="status" class="null"></div>
+                            <div id="status" class="null"></div>
+                            <div id="status" class="null"></div>
+
+                        </div>
+                    </div>
+                    <div id="middle_right">
+                        <div id="middle_status_text">
+                            <p>RUN/STOP</p>
+                            <p>ERROR</p>
+                            <p>MAINT</p>
+                        </div>
+                    </div>
+                    <div id="all_blank" class="all">
+
+                    </div>
+                </div>
+
+                <div id="center_middle_panel">
+                    <div id="all_blank" class="all">
+
+                    </div>
+                    <div id="middle_right" style="height: calc((13*16px) - 0.5px);">
+                        
+                    </div>
+                    <div id="all_blank" class="all">
+
+                    </div>
+                </div>
+
+                <div id="right_middle_panel">
+                
+                    <div id="all_input" class="all">
+                        
+                        <div id="input_container" class="container">
+                            
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+
+                        </div>
+                        <div id="input_container" class="container">
+                            
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+                            <div id="input" class="null"></div>
+
+                        </div>
+                    </div>
+                    <div id="middle_right">
+                        <div id="middle_right_text">
+                            <div id="input0" class="right_text">
+                                <p>.0 .1 .2 .3 .4 .5 .6 .7</p>
+                            </div>
+                            <div id="input1" class="right_text">
+                                <p>.0 .1 .2 .3 .4 .5</p>
+                            </div>
+                        </div>
+                        <div id="center_right_text">
+                            <p>
+                                CPU 1215C
+                            </p>
+                            <p>DC/DC/DC</p>
+                        </div>
+                        <div id="middle_right_text">
+                            <div id="output0" class="right_text">
+                                <p>.0 .1 .2 .3 .4 .5 .6 .7</p>
+                            </div>
+                            <div id="output1" class="right_text">
+                                <p>.0 .1</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="all_output" class="all">
+                        <div id="output_container" class="container">
+                        
+                        <div id="output" class="null" onclick="pushbutton(0)"></div>
+                        <div id="output" class="null" onclick="pushbutton(1)"></div>
+                        <div id="output" class="null" onclick="pushbutton(2)"></div>
+                        <div id="output" class="null" onclick="pushbutton(3)"></div>
+                        <div id="output" class="null" onclick="pushbutton(4)"></div>
+                        <div id="output" class="null" onclick="pushbutton(5)"></div>
+                        <div id="output" class="null" onclick="pushbutton(6)"></div>
+                        <div id="output" class="null" onclick="pushbutton(7)"></div>
+
+                        </div>
+
+                        <div id="output_container" class="container">
+                        
+                        <div id="output" class="null" onclick="pushbutton(8)"></div>
+                        <div id="output" class="null" onclick="pushbutton(9)"></div>
+                        <div id="output" class="off"></div>
+                        <div id="output" class="off"></div>
+                        <div id="output" class="off"></div>
+                        <div id="output" class="off"></div>
+
+                        </div>
+                    </div>
+                </div>
+            
+            </div> <!-- middle_PLC -->
+            <div id="bottom_PLC" class="edges">
+
+            </div>
+            <div id="bottom_left" class="ear">
+            </div>
+        </div>
+
+        <div id="analog_wrapper">
+            <div>
+                <p>SINAL ANALÓGICO:</p>
+                <div id="bar_wrapper">
+                    <div id="outer_bar" class="on">
+                        <div id="inner_bar">
+                        </div>
+                    </div>
+                </div>
+                <p id="analog_signal">--</p>
+            </div>
+        </div>
+
+        <div id="motor_control_button" onclick="goToMotor()">
+            <p>Controle Motor de Passo</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

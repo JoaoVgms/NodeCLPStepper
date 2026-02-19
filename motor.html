@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="images.jpg">
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="./components/link_motor.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTOR</title>
+</head>
+
+<body>
+    <section id="alert" class="hide">
+        <p id="alert_message">--</p>
+    </section>
+
+    <header class="header_container">
+        <div id="plc_info">
+            <!-- status de conexão e inputs do plc. -->
+            <div id="siemens_logo">
+                <img id="logo" src="Siemens.png">
+            </div>
+            <div id="plc_status">
+                <div id="status_container" class="container">
+                    
+                    <div id="status" class="null"></div>
+                    <div id="status" class="null"></div>
+                    <div id="status" class="null"></div>
+
+                </div>
+                <div id="input_container" class="container">
+                            
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+                    <div id="input" class="null"></div>
+
+                </div>
+            </div>
+            <div id="siemens_text">
+                <p>SIMATIC</p>
+                <P>S7-1200</P>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="form_container">
+            <div class="form_header">
+                <div class="form_header_buttons">
+                    <button type="button" class="go_button" id="Enable" onclick="changeEnable(1)">Enable Axis</button>
+                    <button type="button" class="stop_button" id="Disable" onclick="changeEnable(0)">Disable Axis</button>
+                </div>
+                <div class="form_header_text">
+                    
+                    <p id="enabled_text">
+                        Current Status: 
+                    </p>
+                    <div id="enable" class="null">
+
+                    </div>
+                </div>
+            </div>
+            <div class="first_layer">
+                <div class="motor_jog" id="interact">
+                    <button type="button" class="standard_button" id="jog_backward" onmousedown="JogControl(1)">Jog Backward</button>
+                    <button type="button" class="stop_button" id="stop" >Stop</button>
+                    <button type="button" class="standard_button" id="jog_forward" onmousedown="JogControl(2)">Jog Forward</button>
+                </div> 
+                
+                <div class="motor_info">
+                    <div class="wrapper" id="position_wrapper">
+                        <p>Current Position</p>
+                        <div class="info_square" id="current_position">
+                            <div class="info_text">
+                                <p id="position_value">
+                                - -
+                                </p>
+                                <p>
+                                    pulses
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper" id="velocity_wrapper">
+                        <p>Current Velocity</p>
+                        <div class="info_square" id="current_velocity">
+                            <div class="info_text">
+                                <p id="speed_value">
+                                - -
+                                </p>
+                                <p>
+                                    pulses/s
+                                </p>
+                            </div>
+                            <div id="bar_wrapper" class="square">
+                                <div id="outer_bar" class="on">
+                                    <div id="inner_bar">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_layer">
+                <form id="ParameterForm">
+                    <div class="motor_info">
+                        <div class="wrapper" id="velocity_wrapper">
+                            <div class="info_square" id="target_velocity">
+                                <div class="info_text">
+                                    <input type="number" name="targetVelocity" class="input" placeholder="Insert Velocity" min="800" max="30000" id="target_velocity_input">
+                                    <p>
+                                        pulses/s
+                                    </p>
+                                </div>
+                            </div>
+                            <label for="target_velocity_input">Target Velocity</label>
+                        </div>
+                    </div>
+
+                    <div class="ramp_time_info">
+                        <div class="wrapper" id="position_wrapper">
+                            
+                            <div class="info_square" >
+                                <div class="info_text" id="ramp_up" >
+                                    <input type="number" name="rampUpTime" class="input" placeholder="Insert Time" id="target_ramp_up" min="0.1" max="10" step="0.1">
+                                    <p>
+                                        seconds
+                                    </p>
+                                </div>
+                            </div>
+                            <label for="target_ramp_up">Ramp-up Time</label> 
+                        </div>
+                        <div class="wrapper" id="position_wrapper">
+                            
+                            <div class="info_square" >
+                                <div class="info_text" id="ramp_down">
+                                    <input type="number" name="rampDownTime" class="input" placeholder="Insert Time" id="target_ramp_down" min="0.1" max="10" step="0.1">
+                                    <p>
+                                        seconds
+                                    </p>
+                                </div>
+                            </div>
+                            <label for="target_ramp_down">Ramp-down Time</label>
+                        </div>
+
+                    </div>
+
+                    <div class="form_buttons">
+                        <button type="submit" class="standard_button" id="send">Send Parameters</button>
+                        <button type="reset" class="standard_button" id="reset">Reset</button>
+                    </div>
+
+                </form>
+
+            </div>
+        </section>
+        <section class="stepper_status_container">
+            <header class="status_header_container">
+                <p>Status:</p>
+            </header>
+            <section class="status_info_container">
+                <ul class="status_info_list">
+                    <template id="status_template">
+                        <li class="status_info_item">
+                            <div id="status_info_square" class="null"></div>
+                            <p class="status_info_text">nome do elemento</p>
+                        </li>
+                    </template>
+
+                </ul>
+            </section>
+        </section>
+    </main>
+
+</body>
+    <script src="WS_motor.js"></script>
+    <script src="STEPPER_motor.js"></script>
+    <script src="STATUS_motor.js"></script>
+</html>

@@ -1,0 +1,19 @@
+#alert {
+    position: fixed;
+    justify-self: center;
+    background-color: var(--alert_color);
+    width: 25rem;
+    height: 0;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 100ms;
+    z-index: 9999;
+}
+
+#alert.show {
+    height: 4rem;
+    opacity: 1;
+}

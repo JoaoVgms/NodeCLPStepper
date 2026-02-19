@@ -1,0 +1,26 @@
+:root {
+    --main_PLC_color: #879baa;
+    --led_border: #68737c;
+    --error_color: #eb780a;
+    --main_red: #fc3c0c;
+    --main_yellow: #faeb1c;
+    --main_green: #aab414;
+    --main_grey: #808080;
+    --main_background_color: #1b2030;
+    --alert_color: #71818d;
+    --highlight_color_1: #3c4561; 
+    --highlight_color_2: #6e7b85;
+    --main_text_color: #e0e0e0;
+    --progress_bar: #009999;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    color: var(--main_text_color);
+}
+
+body {
+    background-color: var(--main_background_color);
+}

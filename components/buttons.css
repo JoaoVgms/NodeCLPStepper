@@ -1,0 +1,39 @@
+button
+{
+    width: 15rem;
+    background-color:  #202538;
+    text-align: start;
+    border: none;
+    border-left: 1rem solid #a6b7c4;
+    padding: 1rem;
+}
+button:hover
+{
+    cursor: pointer;
+    background-color: #1b2030;
+    border-left: 1rem solid var(--error_color);
+}
+.stop_button
+{
+    /* background-color:  #fd4c4c; */
+    border-left: 1rem solid #ff4415;
+        color: white;
+}
+.stop_button:hover
+{
+    /* background-color:  #ff3939; */
+    border-left: 1rem solid #ff3300;
+
+}
+.go_button
+{
+    /* background-color:  #85c018; */
+    border-left: 1rem solid #6a9122;
+    color: white;
+}
+.go_button:hover
+{
+    /* background-color:  #7cb414; */
+    border-left: 1rem solid #5d801e;
+}
+

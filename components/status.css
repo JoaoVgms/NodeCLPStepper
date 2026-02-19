@@ -1,0 +1,64 @@
+.stepper_status_container
+{
+    width: 20rem;
+    background-color: #323a52;
+}
+
+.status_header_container
+{
+    display: flex;
+    padding: 2rem;
+    padding-left: 2rem;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+    background-color: #262e44;
+    margin-bottom: 1rem;
+}
+
+.status_header_container p
+{
+    width: min-content;
+}
+.status_info_list
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.status_info_item
+{
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 1rem;
+}
+
+#status_info_square
+{
+    border: 1px;
+    border-style: solid;
+    border-color: var(--led_border);
+    width: 1rem;
+    height: 1rem;
+    color: white;
+    background-color: 	var(--error_color);
+    text-align: center;
+    align-content: center;
+    border-radius: 1px;
+    margin: 0.5rem;
+}
+#status_info_square.off
+{
+    background-color: grey;
+}
+#status_info_square.on
+{
+    background-color: var(--main_green);
+}
+.status_info_text
+{
+    width: min-content;
+    height: min-content;
+}
