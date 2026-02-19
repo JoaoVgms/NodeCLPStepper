@@ -1,0 +1,937 @@
+[
+    {
+        "id": "43890c92994675c5",
+        "type": "tab",
+        "label": "STATUS CLP",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "db55366deda39258",
+        "type": "tab",
+        "label": "PAGE",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "5b2dfe19ac4e056c",
+        "type": "MySQLdatabase",
+        "name": "pedidos",
+        "host": "127.0.0.1",
+        "port": "3307",
+        "db": "pedidos",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "fca6ba29327c83e5",
+        "type": "MySQLdatabase",
+        "name": "projetodb",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "projeto_db",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "00407643f828b131",
+        "type": "s7 endpoint",
+        "transport": "iso-on-tcp",
+        "address": "192.168.1.100",
+        "port": "102",
+        "rack": "0",
+        "slot": "1",
+        "localtsaphi": "01",
+        "localtsaplo": "00",
+        "remotetsaphi": "01",
+        "remotetsaplo": "00",
+        "connmode": "rack-slot",
+        "adapter": "",
+        "busaddr": 2,
+        "cycletime": "50",
+        "timeout": "2000",
+        "name": "MAIN_PLC",
+        "vartable": [
+            {
+                "addr": "DB1,INT0",
+                "name": "NODE_OUTPUT"
+            },
+            {
+                "addr": "DB1,INT2",
+                "name": "NODE_OUTPUT_1"
+            },
+            {
+                "addr": "DB1,X4.0",
+                "name": "PLC_DIGITAL_INPUT_1"
+            },
+            {
+                "addr": "DB1,X4.1",
+                "name": "PLC_DIGITAL_INPUT_2"
+            },
+            {
+                "addr": "DB1,X4.2",
+                "name": "PLC_DIGITAL_INPUT_3"
+            },
+            {
+                "addr": "DB1,X4.3",
+                "name": "PLC_DIGITAL_INPUT_4"
+            },
+            {
+                "addr": "DB1,X4.4",
+                "name": "PLC_DIGITAL_INPUT_5"
+            },
+            {
+                "addr": "DB1,X4.5",
+                "name": "PLC_DIGITAL_INPUT_6"
+            },
+            {
+                "addr": "DB1,X4.6",
+                "name": "PLC_DIGITAL_INPUT_7"
+            },
+            {
+                "addr": "DB1,X4.7",
+                "name": "PLC_DIGITAL_INPUT_8"
+            },
+            {
+                "addr": "DB1,X5.0",
+                "name": "PLC_DIGITAL_INPUT_9"
+            },
+            {
+                "addr": "DB1,X5.1",
+                "name": "PLC_DIGITAL_INPUT_10"
+            },
+            {
+                "addr": "DB1,X5.2",
+                "name": "PLC_DIGITAL_INPUT_11"
+            },
+            {
+                "addr": "DB1,X5.3",
+                "name": "PLC_DIGITAL_INPUT_12"
+            },
+            {
+                "addr": "DB1,X5.4",
+                "name": "PLC_DIGITAL_INPUT_13"
+            },
+            {
+                "addr": "DB1,X5.5",
+                "name": "PLC_DIGITAL_INPUT_14"
+            },
+            {
+                "addr": "DB1,R6",
+                "name": "PLC_ANALOG_INPUT_1"
+            },
+            {
+                "addr": "DB2,R4",
+                "name": "CURRENT_VELOCITY"
+            },
+            {
+                "addr": "DB2,R0",
+                "name": "CURRENT_POSITION"
+            },
+            {
+                "addr": "DB2,X18.0",
+                "name": "ENABLE"
+            },
+            {
+                "addr": "DB2,X18.1",
+                "name": "JOG_FORWARD"
+            },
+            {
+                "addr": "DB2,X18.2",
+                "name": "JOG_BACKWARD"
+            },
+            {
+                "addr": "DB2,R20",
+                "name": "TARGET_VELOCITY"
+            },
+            {
+                "addr": "DB2,R24",
+                "name": "RAMP_UP_TIME"
+            },
+            {
+                "addr": "DB2,R28",
+                "name": "RAMP_DOWN_TIME"
+            },
+            {
+                "addr": "DB2,X16.0",
+                "name": "ACTIVATED"
+            },
+            {
+                "addr": "DB2,X16.1",
+                "name": "ENABLED"
+            },
+            {
+                "addr": "DB2,X16.4",
+                "name": "ERROR"
+            },
+            {
+                "addr": "DB2,X16.5",
+                "name": "STANDSTILL"
+            },
+            {
+                "addr": "DB2,X17.2",
+                "name": "CONSTANTVELOCITY"
+            },
+            {
+                "addr": "DB2,X17.3",
+                "name": "ACCELERATING"
+            },
+            {
+                "addr": "DB2,X17.4",
+                "name": "DECELERATING"
+            },
+            {
+                "addr": "DB2,X17.6",
+                "name": "DRIVEREADY"
+            },
+            {
+                "addr": "DB2,X17.7",
+                "name": "RESTARTREQUIRED"
+            }
+        ]
+    },
+    {
+        "id": "2a7b320a211b6b3d",
+        "type": "MySQLdatabase",
+        "name": "node-s7",
+        "host": "127.0.0.1",
+        "port": "3307",
+        "db": "node-s7",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "196a7b519204938b",
+        "type": "MySQLdatabase",
+        "name": "projetodb",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "projeto_db",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "a605c8d9bd8c5f2d",
+        "type": "MySQLdatabase",
+        "name": "stepper",
+        "host": "127.0.0.1",
+        "port": "3307",
+        "db": "node-s7",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "d41b0b92695f63c2",
+        "type": "websocket-listener",
+        "path": "/ws/main",
+        "wholemsg": "false"
+    },
+    {
+        "id": "138730cfaa366ac5",
+        "type": "websocket-listener",
+        "path": "/ws",
+        "wholemsg": "false"
+    },
+    {
+        "id": "b6f4b2a39822b40d",
+        "type": "websocket-listener",
+        "path": "/stepper",
+        "wholemsg": "false"
+    },
+    {
+        "id": "d50a72c56f0e1c48",
+        "type": "websocket-listener",
+        "path": "/status",
+        "wholemsg": "false"
+    },
+    {
+        "id": "7cdd666a3431fc06",
+        "type": "mysql",
+        "z": "43890c92994675c5",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "ATUALIZA_BANCO",
+        "x": 710,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "64f461b65e7cb3e9",
+        "type": "s7 in",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "mode": "all",
+        "variable": "",
+        "diff": false,
+        "name": "READ_PLC",
+        "x": 170,
+        "y": 100,
+        "wires": [
+            [
+                "2aeec0c1ff7fc8eb",
+                "e34d90791cfcc87b",
+                "cf3a4eb88e9fba8c"
+            ]
+        ]
+    },
+    {
+        "id": "2aeec0c1ff7fc8eb",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "INPUT_QUERY",
+        "func": "// LÊ O CLP E ATUALIZA O BANCO CONFORME AS ENTRADAS DIGITAIS.\nif(msg.payload)\n{\n    var INPUT = new Array(14);\n    var ANALOG = msg.payload.PLC_ANALOG_INPUT_1\n    ANALOG = Math.round(ANALOG * 100) / 100;\n\n    for (let i = 0; i < 14; i++) {\n        INPUT[i] = msg.payload[`PLC_DIGITAL_INPUT_${i + 1}`] ? 1 : 0;\n    }\n\n    msg.topic = `UPDATE node SET INPUT1 = ${INPUT[0]}, INPUT2 = ${INPUT[1]}, INPUT3 = ${INPUT[2]}, INPUT4 = ${INPUT[3]}, INPUT5 = ${INPUT[4]} ,INPUT6 = ${INPUT[5]} , INPUT7 = ${INPUT[6]}, INPUT8 = ${INPUT[7]},INPUT9 = ${INPUT[8]},INPUT10 = ${INPUT[9]},INPUT11 = ${INPUT[10]},INPUT12 = ${INPUT[11]},INPUT13 = ${INPUT[12]}, INPUT14 = ${INPUT[13]}, ANALOG_SIGNAL = ${ANALOG} WHERE 1`;\n\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 140,
+        "wires": [
+            [
+                "7cdd666a3431fc06"
+            ]
+        ]
+    },
+    {
+        "id": "029c7c8977ebfccf",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "OUTPUT_QUERY",
+        "func": "// LER O BANCO E INJETAR OS VALORES NO CLP;\n\nmsg.topic = \"SELECT * FROM node WHERE 1\";\n\nif (msg.payload)\n{\n    return msg;\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 280,
+        "wires": [
+            [
+                "628ea58791b9d934"
+            ]
+        ]
+    },
+    {
+        "id": "628ea58791b9d934",
+        "type": "mysql",
+        "z": "43890c92994675c5",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "LÊ_BANCO",
+        "x": 550,
+        "y": 280,
+        "wires": [
+            [
+                "cb1601fe91f7764c"
+            ]
+        ]
+    },
+    {
+        "id": "cb1601fe91f7764c",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "WRITE_PLC",
+        "func": "// LÊ O BANCO E ATUALIZA O CLP CONFORME AS ENTRADAS DIGITAIS.\nvar byte0Value = 0;\nvar byte1Value = 0;\n\nfor (let i = 0; i < 10; i++) {\n    byte0Value += msg.payload[0][`OUTPUT${i + 1}`] == 1 ? Math.pow(2, i) : 0;\n    if (i >= 8)\n    {\n        byte1Value += msg.payload[0][`OUTPUT${i + 1}`] == 1 ? Math.pow(2, i - 8) : 0;\n    }\n}\n\nmsg = [\n    {payload : byte0Value},\n    {payload : byte1Value}\n]\n\n\nreturn msg",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 280,
+        "wires": [
+            [
+                "2a24fa8d81bf5ae5"
+            ],
+            [
+                "8edfbedefd9f8998"
+            ]
+        ]
+    },
+    {
+        "id": "2a24fa8d81bf5ae5",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "NODE_OUTPUT",
+        "name": "",
+        "x": 1010,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "ddec951ea4e3be6a",
+        "type": "status",
+        "z": "43890c92994675c5",
+        "name": "",
+        "scope": [
+            "64f461b65e7cb3e9"
+        ],
+        "x": 160,
+        "y": 180,
+        "wires": [
+            [
+                "3f50df2aeae4b938"
+            ]
+        ]
+    },
+    {
+        "id": "3f50df2aeae4b938",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "STATUS_QUERY",
+        "func": "if (msg.status.text == \"undefined\")\n{\n    msg.topic = \"UPDATE node SET status = 0\"\n}\nelse if (msg.status.text == \"online\")\n{\n    msg.topic = \"UPDATE node SET status = 1\"\n}\nelse if (msg.status.text == \"offline\")\n{\n    msg.topic = \"UPDATE node SET status = 2;\"\n\n}\nelse if (msg.status.text == \"connecting\")\n{\n    msg.topic = \"UPDATE node SET status = 3;\"\n}\nelse\n{\n    msg.topic = \"UPDATE node SET status = 4\"\n}\n\n\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 180,
+        "wires": [
+            [
+                "7cdd666a3431fc06"
+            ]
+        ]
+    },
+    {
+        "id": "8394fb889305a673",
+        "type": "inject",
+        "z": "43890c92994675c5",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "0.05",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 170,
+        "y": 360,
+        "wires": [
+            [
+                "029c7c8977ebfccf",
+                "c1a5e2bcf6ec57a4"
+            ]
+        ]
+    },
+    {
+        "id": "276c3ea616028625",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "CURRENT_VELOCITY",
+        "name": "",
+        "x": 1030,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "06622c175b7e38c3",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "WRITE_PLC",
+        "func": "var enable = msg.payload[0][\"ENABLE\"] == 1 ? true : false;\nvar forward = msg.payload[0][\"JOG_FORWARD\"] == 1 ? true : false;\nvar backward = msg.payload[0][\"JOG_BACKWARD\"] == 1 ? true : false;\nvar targetVelocity = msg.payload[0][\"TARGET_VELOCITY\"];\nvar curVelocity = msg.payload[0][\"CURRENT_VELOCITY\"];\nvar curPosition = msg.payload[0][\"CURRENT_POSITION\"];\nvar rampUp = msg.payload[0][\"RAMP_UP_TIME\"];\nvar rampDown = msg.payload[0][\"RAMP_DOWN_TIME\"];\n\nreturn [\n    { payload: enable},\n    { payload: forward},\n    { payload: backward},\n    { payload: targetVelocity},\n    { payload: curVelocity},\n    { payload: curPosition},\n    { payload: rampUp },\n    { payload: rampDown }\n];",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 460,
+        "wires": [
+            [
+                "127c64f06645d1ed"
+            ],
+            [
+                "fd9af7d92b629f24"
+            ],
+            [
+                "e84c96cf5e6f96a3"
+            ],
+            [
+                "427e4cd6c4648e1e"
+            ],
+            [
+                "276c3ea616028625"
+            ],
+            [
+                "7e174c11db3af5e0"
+            ],
+            [
+                "730d5448b3e3c24d"
+            ],
+            [
+                "4c5f21738e18d8a8"
+            ]
+        ]
+    },
+    {
+        "id": "127c64f06645d1ed",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "ENABLE",
+        "name": "",
+        "x": 980,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "fd9af7d92b629f24",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "JOG_FORWARD",
+        "name": "",
+        "x": 1010,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "e84c96cf5e6f96a3",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "JOG_BACKWARD",
+        "name": "",
+        "x": 1010,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "427e4cd6c4648e1e",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "TARGET_VELOCITY",
+        "name": "",
+        "x": 1020,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "7e174c11db3af5e0",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "CURRENT_POSITION",
+        "name": "",
+        "x": 1020,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "c1a5e2bcf6ec57a4",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "STEPPER_QUERY",
+        "func": "// LER O BANCO E INJETAR OS VALORES NO WEBSOCKET;\n\nmsg.topic = \"SELECT * FROM stepper WHERE 1\";\n\nif (msg.payload) {\n    return msg;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 460,
+        "wires": [
+            [
+                "6a326f8495e1859a"
+            ]
+        ]
+    },
+    {
+        "id": "e34d90791cfcc87b",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "STEPPER_QUERY",
+        "func": "var currentVelocity = msg.payload[\"CURRENT_VELOCITY\"];\nvar currentPosition = msg.payload[\"CURRENT_POSITION\"];\nvar enable = msg.payload[\"ENABLE\"] == true ? 1 : 0;\nvar jogForward = msg.payload[\"JOG_FORWARD\"] == true ? 1 : 0;\nvar jogBackward = msg.payload[\"JOG_BACKWARD\"] == true ? 1 : 0;\nvar targetVelocity = msg.payload[\"TARGET_VELOCITY\"];\n\nmsg.topic = `UPDATE stepper SET DATA_HORA = NOW(), CURRENT_VELOCITY = ${currentVelocity}, CURRENT_POSITION = ${currentPosition}  WHERE 1`\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 60,
+        "wires": [
+            [
+                "7cdd666a3431fc06"
+            ]
+        ]
+    },
+    {
+        "id": "8edfbedefd9f8998",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "NODE_OUTPUT_1",
+        "name": "",
+        "x": 1010,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "6a326f8495e1859a",
+        "type": "mysql",
+        "z": "43890c92994675c5",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "LÊ_BANCO",
+        "x": 550,
+        "y": 460,
+        "wires": [
+            [
+                "06622c175b7e38c3"
+            ]
+        ]
+    },
+    {
+        "id": "730d5448b3e3c24d",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "RAMP_UP_TIME",
+        "name": "",
+        "x": 1010,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "4c5f21738e18d8a8",
+        "type": "s7 out",
+        "z": "43890c92994675c5",
+        "endpoint": "00407643f828b131",
+        "variable": "RAMP_DOWN_TIME",
+        "name": "",
+        "x": 1020,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "cf3a4eb88e9fba8c",
+        "type": "function",
+        "z": "43890c92994675c5",
+        "name": "ST_STATUS_QUERY",
+        "func": "var statusBits = new Array(9);\n\nstatusBits[0] = msg.payload[\"ACTIVATED\"] ? 1 : 0;\nstatusBits[1] = msg.payload[\"ENABLED\"] ? 1 : 0;\nstatusBits[2] = msg.payload[\"ERROR\"] ? 1 : 0;\nstatusBits[3] = msg.payload[\"STANDSTILL\"] ? 1 : 0;\nstatusBits[4] = msg.payload[\"CONSTANTVELOCITY\"] ? 1 : 0;\nstatusBits[5] = msg.payload[\"ACCELERATING\"] ? 1 : 0;\nstatusBits[6] = msg.payload[\"DECELERATING\"] ? 1 : 0;\nstatusBits[7] = msg.payload[\"DRIVEREADY\"] ? 1 : 0;\nstatusBits[8] = msg.payload[\"RESTARTREQUIRED\"] ? 1 : 0;\n\nmsg.topic = `UPDATE stepper_status\nSET ACTIVATED = ${statusBits[0]},\n    ENABLED = ${statusBits[1]},\n    ERROR = ${statusBits[2]},\n    STANDSTILL = ${statusBits[3]},\n    CONSTANTVELOCITY = ${statusBits[4]},\n    ACCELERATING = ${statusBits[5]},\n    DECELERATING = ${statusBits[6]},\n    DRIVEREADY = ${statusBits[7]},\n    RESTARTREQUIRED = ${statusBits[8]}\nWHERE 1`\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 100,
+        "wires": [
+            [
+                "7cdd666a3431fc06"
+            ]
+        ]
+    },
+    {
+        "id": "5481b24421c4378d",
+        "type": "websocket out",
+        "z": "db55366deda39258",
+        "name": "ATUALIZA_WS",
+        "server": "138730cfaa366ac5",
+        "client": "",
+        "x": 1340,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "34658bd5f9016bba",
+        "type": "function",
+        "z": "db55366deda39258",
+        "name": "SELECT",
+        "func": "// LER O BANCO E INJETAR OS VALORES NO WEBSOCKET;\n\nif (msg.payload)\n{\n    return [\n        { topic: \"SELECT * FROM node WHERE 1\" },\n        { topic: \"SELECT * FROM stepper WHERE 1\" },\n        { topic: \"SELECT * FROM stepper_status WHERE 1\" }\n    ]\n}\n\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 280,
+        "wires": [
+            [
+                "fcbd6c7bb4480c4e"
+            ],
+            [
+                "21f360483ea37ea6"
+            ],
+            [
+                "76bf54eb36ab6909"
+            ]
+        ]
+    },
+    {
+        "id": "fcbd6c7bb4480c4e",
+        "type": "mysql",
+        "z": "db55366deda39258",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "READ_DB",
+        "x": 690,
+        "y": 220,
+        "wires": [
+            [
+                "3e9a79f9672e6026"
+            ]
+        ]
+    },
+    {
+        "id": "3e9a79f9672e6026",
+        "type": "function",
+        "z": "db55366deda39258",
+        "name": "PLC_WEBSOCKET_INFO",
+        "func": "var input = new Array(14);\nvar output = new Array(10);\nvar analog = 0.0;\nvar status = 0;\n\nfor (let i = 0; i < 14; i++)\n{\n    input[i] = msg.payload[0][`INPUT${i+1}`] == true ? \"on\" : \"off\";\n}\n\nfor (let i = 0; i < 10; i++) {\n    output[i] = msg.payload[0][`OUTPUT${i + 1}`] == true ? \"on\" : \"off\";\n}\n\nanalog = msg.payload[0][`ANALOG_SIGNAL`];\nstatus = msg.payload[0][`STATUS`];\n\nmsg.payload = {\n    INPUT1: input[0],\n    INPUT2: input[1],\n    INPUT3: input[2],\n    INPUT4: input[3],\n    INPUT5: input[4],\n    INPUT6: input[5],\n    INPUT7: input[6],\n    INPUT8: input[7],\n    INPUT9: input[8],\n    INPUT10: input[9],\n    INPUT11: input[10],\n    INPUT12: input[11],\n    INPUT13: input[12],\n    INPUT14: input[13],\n\n    OUTPUT1: output[0],\n    OUTPUT2: output[1],\n    OUTPUT3: output[2],\n    OUTPUT4: output[3],\n    OUTPUT5: output[4],\n    OUTPUT6: output[5],\n    OUTPUT7: output[6],\n    OUTPUT8: output[7],\n    OUTPUT9: output[8],\n    OUTPUT10: output[9],\n\n    ANALOG: analog,\n    STATUS: status\n\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 920,
+        "y": 220,
+        "wires": [
+            [
+                "5481b24421c4378d"
+            ]
+        ]
+    },
+    {
+        "id": "764267606ccd7170",
+        "type": "websocket in",
+        "z": "db55366deda39258",
+        "name": "RECEBE_JSON",
+        "server": "138730cfaa366ac5",
+        "client": "",
+        "x": 180,
+        "y": 40,
+        "wires": [
+            [
+                "d07845e633e0e1d6"
+            ]
+        ]
+    },
+    {
+        "id": "d07845e633e0e1d6",
+        "type": "function",
+        "z": "db55366deda39258",
+        "name": "UPDATE_OUTPUTS_QUERY",
+        "func": "if (typeof msg.payload === \"string\") {\n    msg.payload = JSON.parse(msg.payload);\n}\n\nvar state = msg.payload.state == \"on\" ? 1 : 0;\nvar index = msg.payload.index;\n\nmsg.topic = `UPDATE node SET OUTPUT${index + 1} = ${state}`\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 40,
+        "wires": [
+            [
+                "cbb0daa04f74dc74"
+            ]
+        ]
+    },
+    {
+        "id": "cbb0daa04f74dc74",
+        "type": "mysql",
+        "z": "db55366deda39258",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "WRITE_DB",
+        "x": 770,
+        "y": 40,
+        "wires": [
+            [
+                "34658bd5f9016bba"
+            ]
+        ]
+    },
+    {
+        "id": "dcf86c89fce0e7ad",
+        "type": "inject",
+        "z": "db55366deda39258",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "0.05",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 170,
+        "y": 280,
+        "wires": [
+            [
+                "34658bd5f9016bba"
+            ]
+        ]
+    },
+    {
+        "id": "8546c8ae6dd484df",
+        "type": "function",
+        "z": "db55366deda39258",
+        "name": "STEPPER_WEBSOCKET_INFO",
+        "func": "var currentVelocity = msg.payload[0][\"CURRENT_VELOCITY\"];\nvar currentPosition = msg.payload[0][\"CURRENT_POSITION\"];\nvar enable = msg.payload[0][\"ENABLE\"] == true ? 1 : 0;\nvar jogForward = msg.payload[0][\"JOG_FORWARD\"] == true ? 1 : 0;\nvar jogBackward = msg.payload[0][\"JOG_BACKWARD\"] == true ? 1 : 0;\nvar targetVelocity = msg.payload[0][\"TARGET_VELOCITY\"];\n\n\nmsg.payload = {\n    CURRENT_VELOCITY: currentVelocity,\n    CURRENT_POSITION: currentPosition,\n    ENABLE: enable,\n    JOG_FORWARD: jogForward,\n    JOG_BACKWARD: jogBackward,\n    TARGET_VELOCITY: targetVelocity\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 280,
+        "wires": [
+            [
+                "2af4d0e5c7978377"
+            ]
+        ]
+    },
+    {
+        "id": "21f360483ea37ea6",
+        "type": "mysql",
+        "z": "db55366deda39258",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "READ_DB",
+        "x": 690,
+        "y": 280,
+        "wires": [
+            [
+                "8546c8ae6dd484df"
+            ]
+        ]
+    },
+    {
+        "id": "2af4d0e5c7978377",
+        "type": "websocket out",
+        "z": "db55366deda39258",
+        "name": "ATUALIZA_STEPPER",
+        "server": "b6f4b2a39822b40d",
+        "client": "",
+        "x": 1360,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "a5bc884156fdb484",
+        "type": "websocket in",
+        "z": "db55366deda39258",
+        "name": "RECEBE_JSON",
+        "server": "b6f4b2a39822b40d",
+        "client": "",
+        "x": 180,
+        "y": 520,
+        "wires": [
+            [
+                "55430c79600141cd"
+            ]
+        ]
+    },
+    {
+        "id": "55430c79600141cd",
+        "type": "function",
+        "z": "db55366deda39258",
+        "name": "UPDATE_STEPPER_QUERY",
+        "func": "if (typeof msg.payload === \"string\") {\n    msg.payload = JSON.parse(msg.payload);\n}\n\nconst fields = [\n    \"JOG_FORWARD\",\n    \"JOG_BACKWARD\",\n    \"TARGET_VELOCITY\",\n    \"TARGET_POSITION\",\n    \"RAMP_UP_TIME\",\n    \"RAMP_DOWN_TIME\",\n    \"ENABLE\"\n];\n\nconst updates = fields\n    .filter(key => msg.payload[key] !== undefined)\n    .map(key => `${key} = ${msg.payload[key]}`);\n\nif (updates.length > 0) {\n    msg.topic = `UPDATE stepper SET ${updates.join(\", \")}`;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 520,
+        "wires": [
+            [
+                "e529b1e96f40dafe"
+            ]
+        ]
+    },
+    {
+        "id": "e529b1e96f40dafe",
+        "type": "mysql",
+        "z": "db55366deda39258",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "WRITE_DB",
+        "x": 770,
+        "y": 520,
+        "wires": [
+            [
+                "34658bd5f9016bba"
+            ]
+        ]
+    },
+    {
+        "id": "76bf54eb36ab6909",
+        "type": "mysql",
+        "z": "db55366deda39258",
+        "mydb": "2a7b320a211b6b3d",
+        "name": "READ_DB",
+        "x": 690,
+        "y": 340,
+        "wires": [
+            [
+                "9f04b8941bc95f3c"
+            ]
+        ]
+    },
+    {
+        "id": "9f04b8941bc95f3c",
+        "type": "function",
+        "z": "db55366deda39258",
+        "name": "STEPPER_STATUS_WEBSOCKET_INFO",
+        "func": "msg.payload = {\n    ACTIVATED : msg.payload[0][\"ACTIVATED\"],\n    ENABLED: msg.payload[0][\"ENABLED\"],\n    ERROR: msg.payload[0][\"ERROR\"],\n    STANDSTILL: msg.payload[0][\"STANDSTILL\"],\n    CONSTANTVELOCITY: msg.payload[0][\"CONSTANTVELOCITY\"],\n    ACCELERATING: msg.payload[0][\"ACCELERATING\"],\n    DECELERATING: msg.payload[0][\"DECELERATING\"],\n    DRIVEREADY: msg.payload[0][\"DRIVEREADY\"],\n    RESTARTREQUIRED: msg.payload[0][\"RESTARTREQUIRED\"]\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 970,
+        "y": 340,
+        "wires": [
+            [
+                "30504095238f3cf8"
+            ]
+        ]
+    },
+    {
+        "id": "30504095238f3cf8",
+        "type": "websocket out",
+        "z": "db55366deda39258",
+        "name": "ATUALIZA_STATUS_STEPPER",
+        "server": "d50a72c56f0e1c48",
+        "client": "",
+        "x": 1390,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "0b23ee944ab905a4",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-node-mysql": "2.0.0",
+            "node-red-contrib-s7": "3.1.1"
+        }
+    }
+]
